@@ -1,7 +1,7 @@
 Wikeen til Opgaven d.29/04.
 
 C# koden for opgaven.
-
+{
 namespace _29_04_opgave
 {
 
@@ -23,4 +23,5 @@ namespace _29_04_opgave
   
     }
                
+}
 }
