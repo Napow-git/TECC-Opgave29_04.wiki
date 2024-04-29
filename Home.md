@@ -3,13 +3,14 @@ Wikeen til Opgaven d.29/04.
 C# koden for opgaven.
 
 namespace _29_04_opgave
-{
-    { 
-    
 
-                public class Bill
+
+
+    {
+
+        public class Bill
         {
-
+        
 
             private int _year;
             public int Year
@@ -22,10 +23,8 @@ namespace _29_04_opgave
             {
                 return 100000m;
             }
-
-        }
-
-
-    } 
-}
   
+        }
+               
+    }
+
